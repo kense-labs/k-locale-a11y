@@ -1,0 +1,8 @@
+{
+  "scope": "WAI-ARIA 无障碍语义树节点导出器，过滤隐藏节点并校验交互角色是否具备可读标签，防止空标签无障碍违规。",
+  "domain": "ARIA 角色、隐藏标记、禁用标记与可读标签长度共 48 组语义树验证。",
+  "mutant": [
+    "    if interactive && label_len == 0 {",
+    "    if false {"
+  ]
+}
