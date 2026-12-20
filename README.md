@@ -1,6 +1,6 @@
 # k-locale-a11y
 
-K1315 · 无障碍语义树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1315 · 无障碍语义树 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 WAI-ARIA 无障碍语义树节点导出器，过滤隐藏节点并校验交互角色是否具备可读标签，防止空标签无障碍违规。
 
@@ -11,7 +11,7 @@ WAI-ARIA 无障碍语义树节点导出器，过滤隐藏节点并校验交互�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_a11y;`：
 
 ```sh
-k add kense-labs/k-locale-a11y --version "^0.1.0"
+k add kense-labs/k-locale-a11y --version "^0.1.1"
 k lock
 k audit
 ```
