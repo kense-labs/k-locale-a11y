@@ -1,4 +1,4 @@
-namespace core;
+namespace locale_a11y_core;
 
 // role: 0=group, 1=button, 2=textbox, 3=checkbox
 fn is_interactive(role: i64) -> bool {

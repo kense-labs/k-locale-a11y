@@ -1,7 +1,7 @@
 namespace locale_a11y;
 
 import std;
-import .internal.core;
+import .internal.locale_a11y_core;
 
 struct A11yNode {
     ok:        bool = false,
@@ -24,7 +24,7 @@ fn expose_tree(role: i64, hidden: bool, disabled: bool, label_len: i64) -> A11yN
     if hidden {
         return A11yNode { ok: true, rc: 0, exposed: false, focusable: false };
     }
-    let interactive = core::is_interactive(role);
+    let interactive = locale_a11y_core::is_interactive(role);
     if interactive && label_len == 0 {
         return A11yNode { ok: false, rc: 2, .. };
     }
