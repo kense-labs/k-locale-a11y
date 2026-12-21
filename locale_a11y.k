@@ -10,14 +10,14 @@ struct A11yNode {
     focusable: bool = false,
 }
 
-fn a11y_diagnostic(rc: i64) -> const u8[:] {
+inline fn a11y_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_aria_role"; }
     if rc == 2 { return "missing_accessible_name"; }
     return "unknown_error";
 }
 
-fn expose_tree(role: i64, hidden: bool, disabled: bool, label_len: i64) -> A11yNode {
+inline fn expose_tree(role: i64, hidden: bool, disabled: bool, label_len: i64) -> A11yNode {
     if role < 0 || role > 3 || label_len < 0 {
         return A11yNode { ok: false, rc: 1, .. };
     }
